@@ -8,7 +8,6 @@
 
 This repository documents foundational **C programming** exercises practiced on **December 7, 2026**. The source file (`practice_7_12.c`) focuses on **decision-making statements** (`if-else`, nested `if-else`, `switch-case`) and **iterative loops** (`for` and `while` loops).
 
-> **Note:** In `practice_7_12.c`, exercises **P1 through P6** are commented out using a multi-line block comment (`/* ... */`) so that **P7** compiles and executes cleanly without variable redeclaration conflicts.
 
 ---
 
