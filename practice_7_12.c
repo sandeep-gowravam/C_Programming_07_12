@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    /*
+    
     // P1 : Check that whether the given number is even or not
     int a ;
     printf("Enter A Number :");
